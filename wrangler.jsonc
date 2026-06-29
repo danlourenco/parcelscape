@@ -1,0 +1,8 @@
+{
+  "name": "parcelscape",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-01",
+  "kv_namespaces": [
+    { "binding": "SITE_CACHE", "id": "PLACEHOLDER_LOCAL", "preview_id": "PLACEHOLDER_LOCAL" }
+  ]
+}
